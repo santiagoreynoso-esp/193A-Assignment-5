@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Fancify Shamcify</title>
+
+		<!-- link to your script file here -->
+		<script src="fancifymytext.js" defer></script>
+	</head>
+
+	<body>
+		<h1>Fancify my Text</h1>
+		
+
+		<!-- Your UI controls go here -->
+		<fieldset>
+			<legend>Text</legend>
+			<textarea id="textInput" rows="4" cols="30"></textarea>
+		</fieldset>
+
+		<fieldset>
+			<legend>Fancify</legend>
+			
+			<button type="button" onclick="makeBigger()">Bigger</button></button>
+			<button type="button" onclick="mooText()">Moo</button>
+		
+			<p>
+				<input type="radio" id="fancy" name="textStyle"
+					onchange="changeStyle()">
+				<label for="fancy">FancyShmancy</label>
+			</p>
+
+			<p>
+    			<input type="radio" id="boring" name="textStyle"
+    		       onchange="changeStyle()">
+ 			   <label for="boring">BoringBetty</label>
+			</p>
+		</fieldset>
+	</body>
+</html>
